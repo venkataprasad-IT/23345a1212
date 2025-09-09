@@ -1,5 +1,5 @@
 ## 🛠️ Tech Stack
 
--  **Frontend:** React, Vanilla JavaScript  
+-  **Frontend:** React, Vanilla CSS
 -  **Backend:** Node.js, Express.js  
 - Images are in frontend folder
